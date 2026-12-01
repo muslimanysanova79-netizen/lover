@@ -11,7 +11,6 @@ import masterclassImg from '../../img/masterclass.png';
 import mapImg from '../../img/karta.png';
 import imagePreview from '../../img/image.png';
 import logoImg from '../../img/logo.png'
-import DetailPage from "../detail-page/detail-page";
 
 function HomePage() {
     const blocks = [
@@ -180,4 +179,4 @@ function HomePage() {
     );
 }
 
-export default DetailPage;
+export default HomePage;

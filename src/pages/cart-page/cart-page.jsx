@@ -4,11 +4,11 @@ function CartPage({cart}) {
     return (
         <div className='cart-page'>
             <h2>
-                {cart.lenght ? 'Карзина' : 'Карзина пуста'}
+                {cart.length ? 'Карзина' : 'Карзина пуста'}
                 </h2>
             {
                 cart.map(item => (
-                    <div className='cart-item'>
+                    <div className='cart-item' key={item.id}>
                         <img src={item.image} alt='' />
                         <h3>{item.name}</h3>
                         <p>{item.count}</p>
