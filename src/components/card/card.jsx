@@ -7,7 +7,7 @@ function Card({data}) {
       <img src={data.image} alt=''/>
       <h3>{data.name}</h3>
       <p>{data.desc}</p>
-    <p>{data.prise}</p>
+    <p>{data.price}</p>
     <div>
         <button>Заказать</button>
         <button>Подробнее</button>

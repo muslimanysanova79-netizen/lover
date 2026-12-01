@@ -9,18 +9,22 @@ function DetailPage({addToCart}) {
 
     const { id } = useParams()
     const [count,setCount] = useState(1)
-    const finedProduct = product.find((item) => item.id == id)
+    const finedProduct = product.find((item) => item.id === Number(id))
 
     function handleBuy(){
         addToCart(finedProduct,count)
         alert('товар добавлен в корзину')
     }
 
+    if (!finedProduct) {
+        return <div className='detail-page'><h2>Товар не найден</h2></div>
+    }
+
     return (
         <div className='detail-page'>
             <div className='detail-container'>
 
-                <img src={finedProduct.Image} alt="" />
+                <img src={finedProduct.image} alt="" />
                 <div className='detail-right'>
                     <div className='detail-product'>
                         <h2>{finedProduct.name}</h2>
@@ -47,7 +51,7 @@ function DetailPage({addToCart}) {
                 <h2>добавьте к заказу</h2>
                 <div className='product-item'>
                       {
-                product.map((item) => <Card data={item} /> )
+                product.map((item) => <Card data={item} key={item.id} /> )
                 } 
                 </div>
               
