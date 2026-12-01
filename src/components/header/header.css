@@ -1,0 +1,54 @@
+.header {
+    border-bottom: 1px solid #ffffff;
+}
+
+.desktop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.desktop button {
+    padding: 10px 30px;
+    border: none;
+    background-color: #e31e24;
+    border-radius: 20px;
+}
+
+.modile {
+    display: none;
+}
+
+@media (max-widht: 500px) {
+    .desktop {
+        display: none;
+    }
+
+
+}
+
+.modile {
+    display: flex;
+    padding: 15px 10px;
+
+}
+
+.modile img {
+    width: 140px;
+}
+
+.b-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
